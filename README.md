@@ -1,4 +1,4 @@
-[![Knewcode](https://avatars.githubusercontent.com/u/16607588?s=96&v=4)](https://kc.gl/)
+[![Knewcode](https://kc.gl/logo.png)](https://kc.gl/)
 # Knewcode
 Currently, the Knewcode platform is exclusively used for backend API development. It supports both x86 and ARM architectures, as well as a variety of operating systems (including Windows and domestic operating systems). It can run as a standalone web server (supporting HTTP and HTTPS) or be deployed on third-party middleware such as Apache, Nginx, and Tomcat. The current version is 1.2.1, and it has already been applied in multiple projects.
 
